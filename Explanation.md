@@ -60,6 +60,7 @@ Edit vite.config.ts to build into the backend folder:
 Step 3: Deploy to GAE
 
 cd server
+
 gcloud app deploy
 
 We will get a live URL like:：
