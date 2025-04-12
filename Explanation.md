@@ -49,7 +49,8 @@ How to Deploy to Google App Engine：
 
 Step 1: Create app.yaml
 
-<img width="827" alt="Screenshot 2025-04-12 at 3 16 36 PM" src="https://github.com/user-attachments/assets/78129bf4-4c6e-4200-9583-96aa0655b801" />
+<img width="950" alt="Screenshot 2025-04-12 at 4 19 28 PM" src="https://github.com/user-attachments/assets/de3713a6-793e-4abd-b64c-ca4ebb1de408" />
+
 
 Step 2: Build the React App into Backend Directory
 
