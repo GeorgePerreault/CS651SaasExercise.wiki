@@ -63,7 +63,8 @@ cd server
 
 gcloud app deploy
 
-We will get a live URL like:：
+We will get a live URL like:
+
 https://project2-454000.wl.r.appspot.com/
 
 
