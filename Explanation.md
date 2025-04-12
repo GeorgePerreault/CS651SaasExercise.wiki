@@ -57,6 +57,13 @@ Edit vite.config.ts to build into the backend folder:
 
 <img width="664" alt="Screenshot 2025-04-12 at 3 20 09 PM" src="https://github.com/user-attachments/assets/12260e9f-0a04-4df0-89f9-8df38037d965" />
 
+Then run:
+
+cd client
+
+npm run build
+
+
 Step 3: Deploy to GAE
 
 cd server
