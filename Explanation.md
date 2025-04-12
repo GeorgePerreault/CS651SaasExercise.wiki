@@ -71,8 +71,7 @@ cd server
 
 gcloud app deploy
 
-
-![Screenshot 2025-04-12 at 4 20 32 PM (2)](https://github.com/user-attachments/assets/d362cae0-043d-480f-a48c-f302081e05f9)
+![Screenshot 2025-04-12 at 4 25 28 PM](https://github.com/user-attachments/assets/5d9925c8-edac-44cf-af22-e07fb87a5be0)
 
 
 We will get a live URL like:
