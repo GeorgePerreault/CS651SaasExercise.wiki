@@ -49,7 +49,7 @@ How to Deploy to Google App Engine：
 
 Step 1: Create app.yaml
 
-<img width="950" alt="Screenshot 2025-04-12 at 4 19 28 PM" src="https://github.com/user-attachments/assets/de3713a6-793e-4abd-b64c-ca4ebb1de408" />
+<img width="834" alt="Screenshot 2025-04-12 at 4 23 24 PM" src="https://github.com/user-attachments/assets/cd2f6be9-9501-49d0-9694-f5ed802f0a44" />
 
 
 Step 2: Build the React App into Backend Directory
@@ -70,6 +70,10 @@ Step 3: Deploy to GAE
 cd server
 
 gcloud app deploy
+
+
+![Screenshot 2025-04-12 at 4 20 32 PM (2)](https://github.com/user-attachments/assets/d362cae0-043d-480f-a48c-f302081e05f9)
+
 
 We will get a live URL like:
 
